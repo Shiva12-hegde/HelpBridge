@@ -1,0 +1,7 @@
+{
+  "name": "HelpBridge",
+  "description": "A smart community service platform connecting help seekers, volunteers, NGOs, and donors.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
